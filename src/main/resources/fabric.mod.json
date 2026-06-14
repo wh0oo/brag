@@ -12,7 +12,7 @@
 	},
 	"license": "MIT",
 	"icon": "assets/brag/icon.png",
-	"environment": "*",
+	"environment": "server",
 	"entrypoints": {
 		"main": [
 			"com.wh0oo.brag.BragMod"
