@@ -1,9 +1,14 @@
-# Example Mod
+# Brag
 
-## Setup
+A lightweight **server-side Fabric mod** for **Minecraft 26.1.2** that adds `/brag`, a simple command for showing off the item in your main hand.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+When a player runs `/brag`, the server broadcasts a chat message with the held item displayed as a hoverable tooltip.
 
-## License
+## What It Does
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+`/brag` lets players show off what they are holding without needing to type out the item name.
+
+Example:
+
+```text
+dontflex is flexing [64x Firework Rocket]
