@@ -1,6 +1,6 @@
 # Brag
 
-A lightweight **server-side Fabric mod** for **Minecraft 26.1.2** that adds `/brag`, a simple command for showing off the item in your main hand.
+A lightweight **server-side Fabric mod** for **Minecraft** that adds `/brag`, a simple command for showing off the item in your main hand.
 
 When a player runs `/brag`, the server broadcasts a chat message with the held item displayed as a hoverable tooltip.
 
