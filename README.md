@@ -1,4 +1,4 @@
-# Brag
+# brag
 
 A lightweight **server-side Fabric mod** for **Minecraft** that adds `/brag`, a simple command for showing off the item in your main hand.
 
